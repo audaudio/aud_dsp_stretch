@@ -9,4 +9,4 @@
 // coverage:ignore-file
 
 /// The version of the `aud_dsp_stretch` package.
-const String audDspStretchVersion = '1.0.0';
+const String audDspStretchVersion = '1.0.1';
